@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Документи | CodeMaster C++</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-top">
+      <div class="header-flex">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">C++</div>
+          <div class="logo-text">Code<span>Master</span></div>
+        </a>
+        <button class="nav-toggle" id="navToggle">&#9776;</button>
+      </div>
+    </div>
+    <div class="container">
+      <nav class="main-nav" id="mainNav">
+        <div class="nav-item">
+          <a href="index.html" class="nav-link">Головна</a>
+        </div>
+        <div class="nav-item">
+          <button class="nav-link" onclick="toggleDropdown(this)">
+            Модули <span class="arrow">&#9662;</span>
+          </button>
+          <div class="dropdown-menu wide">
+            <div class="dropdown-header">Модуль 1 - Основні поняття</div>
+            <a href="topic1-1.html" class="dropdown-item">
+              <span class="mod-num">1</span>
+              <span class="mod-info"><span class="mod-title">Тема 1.1</span><span class="mod-count">Мова програмування, IDE, історія</span></span>
+            </a>
+            <a href="topic1-2.html" class="dropdown-item">
+              <span class="mod-num">2</span>
+              <span class="mod-info"><span class="mod-title">Тема 1.2</span><span class="mod-count">Компілятор, інтерпретатор, компонувальник</span></span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-header">Модуль 2 - Вступ у програмування</div>
+            <a href="topic2-1.html" class="dropdown-item">
+              <span class="mod-num">1</span>
+              <span class="mod-info"><span class="mod-title">Тема 2.1</span><span class="mod-count">Вступ в програмування</span></span>
+            </a>
+            <a href="topic2-2.html" class="dropdown-item">
+              <span class="mod-num">2</span>
+              <span class="mod-info"><span class="mod-title">Тема 2.2</span><span class="mod-count">Типи даних і змінні</span></span>
+            </a>
+            <a href="topic2-3.html" class="dropdown-item">
+              <span class="mod-num">3</span>
+              <span class="mod-info"><span class="mod-title">Тема 2.3</span><span class="mod-count">Арифметичні вирази</span></span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-header">Модуль 3 - Алгоритмічний вибір</div>
+            <a href="topic3-1.html" class="dropdown-item">
+              <span class="mod-num">1</span>
+              <span class="mod-info"><span class="mod-title">Тема 3.1</span><span class="mod-count">Вибір альтернатив (if-else, switch)</span></span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-header">Модуль 4 - Підпрограми</div>
+            <a href="topic4-1.html" class="dropdown-item">
+              <span class="mod-num">1</span>
+              <span class="mod-info"><span class="mod-title">Тема 4.1</span><span class="mod-count">Підпрограми, процедури, функції</span></span>
+            </a>
+            <a href="topic4-2.html" class="dropdown-item">
+              <span class="mod-num">2</span>
+              <span class="mod-info"><span class="mod-title">Тема 4.2</span><span class="mod-count">Структура програм, області видимості</span></span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-header">Модуль 5 - Алгоритми</div>
+            <a href="topic5-1.html" class="dropdown-item">
+              <span class="mod-num">1</span>
+              <span class="mod-info"><span class="mod-title">Тема 5.1</span><span class="mod-count">Алгоритми і величини</span></span>
+            </a>
+            <a href="topic5-2.html" class="dropdown-item">
+              <span class="mod-num">2</span>
+              <span class="mod-info"><span class="mod-title">Тема 5.2</span><span class="mod-count">Розгалуження і цикли</span></span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-header">Модуль 6 - Масиви та рядки</div>
+            <a href="topic6-1.html" class="dropdown-item">
+              <span class="mod-num">1</span>
+              <span class="mod-info"><span class="mod-title">Тема 6.1</span><span class="mod-count">Одновимірні масиви</span></span>
+            </a>
+            <a href="topic6-2.html" class="dropdown-item">
+              <span class="mod-num">2</span>
+              <span class="mod-info"><span class="mod-title">Тема 6.2</span><span class="mod-count">Символьні строки</span></span>
+            </a>
+            <a href="topic6-3.html" class="dropdown-item">
+              <span class="mod-num">3</span>
+              <span class="mod-info"><span class="mod-title">Тема 6.3</span><span class="mod-count">Багатовимірні масиви</span></span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-header">Модуль 7 - Структури даних</div>
+            <a href="topic7-1.html" class="dropdown-item">
+              <span class="mod-num">1</span>
+              <span class="mod-info"><span class="mod-title">Тема 7.1</span><span class="mod-count">Структури</span></span>
+            </a>
+            <a href="topic7-2.html" class="dropdown-item">
+              <span class="mod-num">2</span>
+              <span class="mod-info"><span class="mod-title">Тема 7.2</span><span class="mod-count">Масиви структур</span></span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-header">Модуль 8 - Покажчики</div>
+            <a href="topic8-1.html" class="dropdown-item">
+              <span class="mod-num">1</span>
+              <span class="mod-info"><span class="mod-title">Тема 8.1</span><span class="mod-count">Покажчики, ініціалізація</span></span>
+            </a>
+            <a href="topic8-2.html" class="dropdown-item">
+              <span class="mod-num">2</span>
+              <span class="mod-info"><span class="mod-title">Тема 8.2</span><span class="mod-count">Масиви покажчиків</span></span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-header">Модуль 9 - Робота з файлами</div>
+            <a href="topic9-1.html" class="dropdown-item">
+              <span class="mod-num">1</span>
+              <span class="mod-info"><span class="mod-title">Тема 9.1</span><span class="mod-count">Текстові файли</span></span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-header">Модуль 10 - Динамічні структури</div>
+            <a href="topic10-1.html" class="dropdown-item">
+              <span class="mod-num">1</span>
+              <span class="mod-info"><span class="mod-title">Тема 10.1</span><span class="mod-count">Зв'язаний список</span></span>
+            </a>
+            <a href="topic10-2.html" class="dropdown-item">
+              <span class="mod-num">2</span>
+              <span class="mod-info"><span class="mod-title">Тема 10.2</span><span class="mod-count">Стеки, черги, деки</span></span>
+            </a>
+            <a href="topic10-3.html" class="dropdown-item">
+              <span class="mod-num">3</span>
+              <span class="mod-info"><span class="mod-title">Тема 10.3</span><span class="mod-count">Дерева</span></span>
+            </a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="documents.html" class="nav-link active">&#128196; Документи</a>
+        </div>
+        <div class="nav-item">
+          <a href="index.html#about" class="nav-link">Про курс</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="doc-hero">
+    <div class="container">
+      <h1>&#128196; Бібліотека документів</h1>
+      <p>Завантажуйте, переглядайте та керуйте вашими PDF-документами. Усі файли зберігаються локально у вашому браузері.</p>
+    </div>
+  </section>
+
+  <!-- Upload Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Завантажити документ</h2>
+        <p>Перетягніть PDF-файл у зону нижче або натисніть для вибору</p>
+      </div>
+
+      <div class="upload-zone" id="uploadZone">
+        <div class="upload-zone-icon">&#128228;</div>
+        <div class="upload-zone-text">Перетягніть PDF сюди</div>
+        <div class="upload-zone-hint">або натисніть для вибору файлу (макс. 10 МБ)</div>
+        <input type="file" id="fileInput" accept=".pdf,application/pdf">
+      </div>
+    </div>
+  </section>
+
+  <!-- Documents List Section -->
+  <section class="section section-accent">
+    <div class="container">
+      <div class="section-header">
+        <h2>Ваші документи</h2>
+        <p id="docCount">Завантажено документів: 0</p>
+      </div>
+
+      <div id="documentsList" class="documents-grid">
+        <!-- Documents will be loaded here by JavaScript -->
+      </div>
+
+      <div id="emptyState" class="empty-state" style="display: none;">
+        <div class="empty-state-icon">&#128196;</div>
+        <h3>Немає документів</h3>
+        <p>Завантажте свій перший PDF-файл, і він з'явиться тут</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PDF Viewer Overlay -->
+  <div class="pdf-viewer-overlay" id="pdfViewerOverlay">
+    <div class="pdf-viewer-container">
+      <div class="pdf-viewer-header">
+        <span class="pdf-viewer-title" id="pdfViewerTitle">Перегляд документа</span>
+        <button class="pdf-viewer-close" id="pdfViewerClose">&times;</button>
+      </div>
+      <div class="pdf-viewer-body" id="pdfViewerBody">
+        <div class="pdf-fallback" id="pdfFallback">
+          <p>PDF-переглядач недоступний у вашому браузері.</p>
+          <a href="#" id="pdfFallbackLink" class="btn btn-primary" target="_blank">Відкрити PDF у новій вкладці</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h4>CodeMaster C++</h4>
+          <p>Навчальний курс з програмування мовою C++. Від основ до просунутих тем &#8212; структури даних, алгоритми та об'єктно-орієнтоване програмування.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навігація</h4>
+          <p><a href="index.html">Головна</a><br><a href="index.html#modules">Модулі курсу</a><br><a href="documents.html">Документи</a><br><a href="index.html#about">Про курс</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Контакти</h4>
+          <p>З питань щодо курсу звертайтесь за електронною поштою.<br>&copy; 2025 CodeMaster. Всі права захищено.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Створено з метою навчання програмуванню мовою C++</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ===== Mobile Navigation =====
+    document.getElementById('navToggle').addEventListener('click', function() {
+      document.getElementById('mainNav').classList.toggle('open');
+    });
+    function toggleDropdown(btn) {
+      if (window.innerWidth <= 768) {
+        btn.parentElement.classList.toggle('dropdown-open');
+      }
+    }
+
+    // ===== Documents Manager =====
+    var STORAGE_KEY = 'codemaster_documents';
+    var MAX_FILE_SIZE = 10 * 1024 * 1024; // 10MB
+
+    // Load documents from localStorage
+    function loadDocuments() {
+      var stored = localStorage.getItem(STORAGE_KEY);
+      if (stored) {
+        try {
+          return JSON.parse(stored);
+        } catch(e) {
+          return [];
+        }
+      }
+      return [];
+    }
+
+    // Save documents to localStorage
+    function saveDocuments(docs) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(docs));
+    }
+
+    // Format file size
+    function formatSize(bytes) {
+      if (bytes < 1024) return bytes + ' Б';
+      if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' КБ';
+      return (bytes / (1024 * 1024)).toFixed(1) + ' МБ';
+    }
+
+    // Format date
+    function formatDate(timestamp) {
+      var d = new Date(timestamp);
+      var day = d.getDate();
+      var month = d.getMonth() + 1;
+      var year = d.getFullYear();
+      var hours = d.getHours();
+      var mins = d.getMinutes();
+      return (day < 10 ? '0' : '') + day + '.' + (month < 10 ? '0' : '') + month + '.' + year +
+             ' ' + (hours < 10 ? '0' : '') + hours + ':' + (mins < 10 ? '0' : '') + mins;
+    }
+
+    // Generate unique ID
+    function generateId() {
+      return 'doc_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    }
+
+    // Get file icon based on type
+    function getFileIcon(name) {
+      var ext = name.split('.').pop().toLowerCase();
+      if (ext === 'pdf') return '&#128213;';
+      return '&#128196;';
+    }
+
+    // Render documents list
+    function renderDocuments() {
+      var docs = loadDocuments();
+      var container = document.getElementById('documentsList');
+      var emptyState = document.getElementById('emptyState');
+      var countLabel = document.getElementById('docCount');
+
+      countLabel.textContent = 'Завантажено документів: ' + docs.length;
+
+      if (docs.length === 0) {
+        container.innerHTML = '';
+        emptyState.style.display = 'block';
+        return;
+      }
+
+      emptyState.style.display = 'none';
+      var html = '';
+
+      for (var i = 0; i < docs.length; i++) {
+        var doc = docs[i];
+        html +=
+          '<div class="doc-card">' +
+            '<div class="doc-icon">' + getFileIcon(doc.name) + '</div>' +
+            '<div class="doc-name">' + escapeHtml(doc.name) + '</div>' +
+            '<div class="doc-meta">' + formatSize(doc.size) + ' &middot; ' + formatDate(doc.date) + '</div>' +
+            '<div class="doc-actions">' +
+              '<button class="btn btn-primary btn-sm" onclick="viewDocument(\'' + doc.id + '\')">' +
+                '&#128065; Перегляд' +
+              '</button>' +
+              '<a class="btn btn-success btn-sm" href="' + doc.data + '" download="' + doc.name + '">' +
+                '&#11015; Завантажити' +
+              '</a>' +
+              '<button class="btn btn-danger btn-sm" onclick="deleteDocument(\'' + doc.id + '\')">' +
+                '&#128465; Видалити' +
+              '</button>' +
+            '</div>' +
+          '</div>';
+      }
+
+      container.innerHTML = html;
+    }
+
+    // Escape HTML
+    function escapeHtml(text) {
+      var div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    // Add document
+    function addDocument(name, size, data) {
+      var docs = loadDocuments();
+      docs.unshift({
+        id: generateId(),
+        name: name,
+        size: size,
+        data: data,
+        date: Date.now()
+      });
+      saveDocuments(docs);
+      renderDocuments();
+    }
+
+    // Delete document
+    function deleteDocument(id) {
+      if (!confirm('Ви впевнені, що хочете видалити цей документ?')) return;
+      var docs = loadDocuments();
+      var filtered = [];
+      for (var i = 0; i < docs.length; i++) {
+        if (docs[i].id !== id) {
+          filtered.push(docs[i]);
+        }
+      }
+      saveDocuments(filtered);
+      renderDocuments();
+    }
+
+    // View document
+    function viewDocument(id) {
+      var docs = loadDocuments();
+      var doc = null;
+      for (var i = 0; i < docs.length; i++) {
+        if (docs[i].id === id) {
+          doc = docs[i];
+          break;
+        }
+      }
+      if (!doc) return;
+
+      var overlay = document.getElementById('pdfViewerOverlay');
+      var title = document.getElementById('pdfViewerTitle');
+      var body = document.getElementById('pdfViewerBody');
+
+      title.textContent = doc.name;
+
+      // Try to show PDF in iframe
+      var isMobile = window.innerWidth <= 768;
+      if (isMobile) {
+        // On mobile, open in new tab
+        window.open(doc.data, '_blank');
+        return;
+      }
+
+      body.innerHTML = '<iframe src="' + doc.data + '" title="' + escapeHtml(doc.name) + '"></iframe>';
+      overlay.classList.add('active');
+    }
+
+    // Close viewer
+    document.getElementById('pdfViewerClose').addEventListener('click', function() {
+      document.getElementById('pdfViewerOverlay').classList.remove('active');
+    });
+
+    // Close on overlay click
+    document.getElementById('pdfViewerOverlay').addEventListener('click', function(e) {
+      if (e.target === this) {
+        this.classList.remove('active');
+      }
+    });
+
+    // ===== Upload Zone =====
+    var uploadZone = document.getElementById('uploadZone');
+    var fileInput = document.getElementById('fileInput');
+
+    uploadZone.addEventListener('click', function() {
+      fileInput.click();
+    });
+
+    uploadZone.addEventListener('dragover', function(e) {
+      e.preventDefault();
+      this.classList.add('dragover');
+    });
+
+    uploadZone.addEventListener('dragleave', function(e) {
+      e.preventDefault();
+      this.classList.remove('dragover');
+    });
+
+    uploadZone.addEventListener('drop', function(e) {
+      e.preventDefault();
+      this.classList.remove('dragover');
+      var files = e.dataTransfer.files;
+      if (files.length > 0) {
+        handleFile(files[0]);
+      }
+    });
+
+    fileInput.addEventListener('change', function() {
+      if (this.files.length > 0) {
+        handleFile(this.files[0]);
+        this.value = '';
+      }
+    });
+
+    function handleFile(file) {
+      // Validate
+      if (file.type !== 'application/pdf' && !file.name.toLowerCase().endsWith('.pdf')) {
+        alert('Будь ласка, завантажте файл у форматі PDF');
+        return;
+      }
+      if (file.size > MAX_FILE_SIZE) {
+        alert('Файл занадто великий. Максимальний розмір: 10 МБ');
+        return;
+      }
+
+      var reader = new FileReader();
+      reader.onload = function(e) {
+        addDocument(file.name, file.size, e.target.result);
+        showUploadSuccess(file.name);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function showUploadSuccess(name) {
+      var zone = document.getElementById('uploadZone');
+      var original = zone.innerHTML;
+      zone.innerHTML =
+        '<div class="upload-zone-icon">&#9989;</div>' +
+        '<div class="upload-zone-text">Файл завантажено!</div>' +
+        '<div class="upload-zone-hint">' + escapeHtml(name) + ' додано до бібліотеки</div>' +
+        '<input type="file" id="fileInput" accept=".pdf,application/pdf" style="display:none">';
+
+      setTimeout(function() {
+        zone.innerHTML = original;
+        // Re-attach events
+        document.getElementById('fileInput').addEventListener('change', function() {
+          if (this.files.length > 0) {
+            handleFile(this.files[0]);
+            this.value = '';
+          }
+        });
+      }, 2500);
+    }
+
+    // ===== Initialize =====
+    renderDocuments();
+  </script>
+</body>
+</html>
